@@ -1,0 +1,17 @@
+{
+  "name": "SIVerseAgent",
+  "version": "0.1.0",
+  "description": "Automates ERP workflows.",
+  "component": "agent",
+  "config": {
+    "triggers": [
+      {
+        "name": "input",
+        "type": "textarea",
+        "required": true,
+        "description": "Describe the ERP task to perform.",
+        "friendly_name": "Request"
+      }
+    ]
+  }
+}
