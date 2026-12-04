@@ -24,23 +24,7 @@ SIVerseAi sits alongside an existing ERP system and automates repetitive busines
 
 ## Getting started
 
-Built on the Aetherion SDK. Requires Python 3.12 and [uv](https://docs.astral.sh/uv/).
-
-```bash
-cp .env.example .env      # fill in values
-uv sync
-set -a && source .env && set +a
-aetherion run
-```
-
-### Project layout
-
-```
-src/
-  agent/     agent workflow (deterministic, no I/O) + metadata.json (UI triggers)
-  tools/     tools: all external I/O (LLM, ERP APIs, storage) goes here
-  prompts/   system prompt (to be added once the problem statement is final)
-```
+_Setup instructions will be added as the project develops._
 
 ## Team
 
